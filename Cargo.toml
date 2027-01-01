@@ -23,7 +23,7 @@ strip = true
 name = "rexor"
 
 [dependencies]
-clearscreen = "4.0.2"
+clearscreen = "5.0.0"
 colored = "3"
-rfd = "0.15.4"
-rpassword = "7.4.0"
+rfd = "0.17.2"
+rpassword = "8.0.0"
